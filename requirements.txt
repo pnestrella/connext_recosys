@@ -1,0 +1,8 @@
+light-embed
+fastapi
+uvicorn
+pydantic
+python-dotenv
+groq
+scipy
+pymongo
